@@ -1,0 +1,15 @@
+{
+  "name": "master-yousef-wolfffffee",
+  "private": true,
+  "version": "1.0.0",
+  "description": "MASTER YOUSEF WOLF Cloudflare Worker panel",
+  "scripts": {
+    "dev": "node scripts/repair-worker.js && node scripts/verify-wolf.js && wrangler dev",
+    "deploy": "node scripts/repair-worker.js && node scripts/verify-wolf.js && wrangler deploy",
+    "tail": "wrangler tail",
+    "check": "node scripts/repair-worker.js && node scripts/verify-wolf.js && wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
